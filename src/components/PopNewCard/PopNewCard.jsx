@@ -1,3 +1,5 @@
+import React from 'react';
+
 function PopNewCard() {
 	return (
 <div className="pop-new-card" id="popNewCard">
@@ -37,6 +39,10 @@ function PopNewCard() {
 					</div>
 				</div>
 			</div>
+			
+	
 	);
+
 }
+
             export default PopNewCard;

@@ -1,7 +1,8 @@
+import React from 'react';
+
 function PopUser() {
     return (
 <div className="wrapper">
-        return ()
             <div className="pop-exit" id="popExit">
                 <div className="pop-exit__container">
                     <div className="pop-exit__block">
@@ -20,4 +21,4 @@ function PopUser() {
     </div>
     );
     }
-             export default PopUser;
+export default PopUser;

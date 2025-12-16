@@ -1,3 +1,5 @@
+import React from 'react';
+
 function PopBrowse() {
 	return (
 <div className="pop-browse" id="popBrowse">
